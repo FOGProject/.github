@@ -7,8 +7,7 @@ repository in the FOGProject organization that has no `GOVERNANCE.md` of its own
 
 - **Lead maintainer:** Tom Elliott ([@mastacontrola](https://github.com/mastacontrola)).
   The lead maintainer makes the final decisions on direction, merges, and releases.
-- **Maintainers:** [@darksidemilk](https://github.com/darksidemilk),
-  [@rluzuriaga](https://github.com/rluzuriaga).
+- **Maintainer:** [@darksidemilk](https://github.com/darksidemilk).
 
 ## How decisions are made
 
